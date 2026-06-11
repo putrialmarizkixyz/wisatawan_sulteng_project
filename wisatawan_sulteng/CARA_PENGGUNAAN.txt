@@ -1,0 +1,154 @@
+========================================================
+  PANDUAN PENGGUNAAN PROJECT ANALISIS WISATAWAN SULTENG
+========================================================
+
+Judul Project:
+  Prediksi Jumlah Perjalanan Wisatawan Nusantara
+  Berdasarkan Kabupaten/Kota di Provinsi Sulawesi Tengah
+  Menggunakan Metode Regresi Linear
+
+========================================================
+LANGKAH 1: PERSIAPAN SISTEM
+========================================================
+
+Pastikan Python versi 3.9 atau lebih baru telah terinstal.
+Cek versi Python dengan perintah:
+
+    python --version
+    atau
+    python3 --version
+
+Jika belum terinstal, unduh dari: https://www.python.org/downloads/
+
+========================================================
+LANGKAH 2: INSTALL DEPENDENSI
+========================================================
+
+Buka terminal / command prompt, arahkan ke folder project:
+
+    cd path/ke/wisatawan_sulteng
+
+Kemudian install semua library yang dibutuhkan:
+
+    pip install -r requirements.txt
+
+Proses ini memerlukan koneksi internet dan mungkin membutuhkan
+beberapa menit tergantung kecepatan koneksi.
+
+Verifikasi instalasi:
+
+    python -c "import pandas, numpy, matplotlib, seaborn, sklearn; print('OK')"
+
+========================================================
+LANGKAH 3: PERSIAPAN FILE DATASET
+========================================================
+
+Pastikan file dataset berikut berada di folder project:
+
+    Gabungan_1Sheet_Wisatawan_Sulteng_2024_2026.xlsx
+
+Struktur folder yang benar:
+
+    wisatawan_sulteng/
+    ├── analysis.ipynb
+    ├── Gabungan_1Sheet_Wisatawan_Sulteng_2024_2026.xlsx
+    ├── requirements.txt
+    └── ...
+
+========================================================
+LANGKAH 4: MEMBUKA JUPYTER NOTEBOOK
+========================================================
+
+Jalankan perintah berikut di terminal:
+
+    jupyter notebook
+
+Atau jika menggunakan JupyterLab:
+
+    jupyter lab
+
+Browser akan terbuka secara otomatis. Navigasikan ke folder
+project dan buka file "analysis.ipynb".
+
+Alternatif: Gunakan VS Code dengan ekstensi Jupyter.
+
+========================================================
+LANGKAH 5: MENJALANKAN NOTEBOOK
+========================================================
+
+Di dalam Jupyter Notebook:
+
+1. Klik menu "Kernel" → "Restart & Run All"
+   (untuk menjalankan semua sel sekaligus)
+
+   ATAU jalankan sel satu per satu dengan menekan:
+   Shift + Enter
+
+2. Tunggu hingga semua sel selesai dieksekusi.
+   Sel yang sedang berjalan ditandai dengan [*] di kiri sel.
+
+3. Pastikan tidak ada pesan error merah. Jika ada,
+   bacalah pesan errornya dan pastikan dataset ada
+   di lokasi yang benar.
+
+========================================================
+LANGKAH 6: HASIL EVALUASI MODEL
+========================================================
+
+Setelah notebook dijalankan, hasil evaluasi akan tampil
+di output Sel 9 (Evaluasi Model):
+
+    R² Score : 0.1099
+    MAE      : 144,035
+    MSE      : 102,534,922,946
+    RMSE     : 320,211
+
+Interpretasi:
+- R² = 0.11 artinya model menjelaskan 11% variasi data
+- MAE menunjukkan rata-rata kesalahan prediksi
+- RMSE sensitif terhadap outlier besar (Kota Palu)
+
+========================================================
+LANGKAH 7: LOKASI OUTPUT GRAFIK
+========================================================
+
+Semua grafik disimpan otomatis ke folder:
+
+    wisatawan_sulteng/grafik/
+
+Daftar file grafik yang dihasilkan:
+
+    01_histogram_distribusi.png   - Distribusi jumlah wisatawan
+    02_boxplot_per_kabupaten.png  - Boxplot per kabupaten/kota
+    03_lineplot_tren.png          - Tren per kabupaten
+    04_scatterplot_bulan.png      - Scatter bulan vs wisatawan
+    05_heatmap_korelasi.png       - Korelasi antar variabel
+    06_barchart_ratarata.png      - Rata-rata per kabupaten
+    07_distribusi_per_tahun.png   - Distribusi per tahun (violin)
+    08_trend_bulanan.png          - Tren bulanan total
+    09_scatter_actual_vs_pred.png - Aktual vs Prediksi (scatter)
+    10_line_actual_vs_pred.png    - Aktual vs Prediksi (garis)
+    11_residual_plot.png          - Residual plot
+    12_error_distribution.png     - Distribusi error/residual
+
+========================================================
+LANGKAH 8: MEMBACA LAPORAN
+========================================================
+
+Laporan ilmiah tersedia dalam format Word:
+
+    Laporan_Regresi_Wisatawan_Sulteng.docx
+
+Buka dengan Microsoft Word atau LibreOffice Writer.
+
+========================================================
+CATATAN PENTING
+========================================================
+
+- Jangan mengubah nama atau lokasi file dataset
+- Jalankan sel secara berurutan (dari atas ke bawah)
+- Pastikan folder "grafik/" ada di dalam folder project
+  (dibuat otomatis oleh kode jika belum ada)
+- Untuk pertanyaan dan kendala, lihat README.md
+
+========================================================
