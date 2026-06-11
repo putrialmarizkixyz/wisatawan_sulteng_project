@@ -4,6 +4,14 @@
 
 ---
 
+### Informasi Tugas
+
+Mata Kuliah : Statistika & Probabilitas  
+Mahasiswa : Putri Alma Rizki  
+NIM : F5512520077  
+
+---
+
 ## Deskripsi
 
 Project ini merupakan tugas akhir mata kuliah Statistika & Probabilitas yang bertujuan untuk memprediksi jumlah perjalanan wisatawan nusantara berdasarkan kabupaten/kota tujuan di Provinsi Sulawesi Tengah menggunakan metode **Regresi Linear**. Analisis mencakup eksplorasi data, pembersihan, transformasi, pemodelan, dan evaluasi model.
@@ -39,7 +47,6 @@ seaborn
 scikit-learn
 scipy
 openpyxl
-python-docx
 ```
 
 ---
@@ -47,19 +54,13 @@ python-docx
 ## Cara Menjalankan
 
 ```bash
-# 1. Install dependensi
-pip install -r requirements.txt
+# 1. Install library yang diperlukan
+pip install pandas numpy matplotlib seaborn scikit-learn scipy openpyxl
 
-# 2. Salin file Excel ke folder project
-cp "Gabungan_1Sheet_Wisatawan_Sulteng_2024_2026.xlsx" wisatawan_sulteng/
-
-# 3. Masuk ke folder project
-cd wisatawan_sulteng
-
-# 4. Buka Jupyter Notebook
+# 2. Buka Jupyter Notebook
 jupyter notebook analysis.ipynb
 
-# 5. Jalankan semua sel (Run All)
+# 3. Jalankan semua sel (Run All)
 ```
 
 ---
@@ -67,12 +68,10 @@ jupyter notebook analysis.ipynb
 ## Struktur Project
 
 ```
-wisatawan_sulteng/
+wisatawan_sulteng_project/
 ├── analysis.ipynb                    # Notebook utama analisis
 ├── README.md                         # Dokumentasi project
-├── requirements.txt                  # Daftar library
-├── CARA_PENGGUNAAN.txt               # Panduan penggunaan
-├── Laporan_Regresi_Wisatawan_Sulteng.docx  # Laporan ilmiah
+├── wisatawan_sulteng/                # File dan data pendukung analisis
 ├── Gabungan_1Sheet_Wisatawan_Sulteng_2024_2026.xlsx  # Dataset
 └── grafik/
     ├── 01_histogram_distribusi.png
@@ -109,5 +108,3 @@ wisatawan_sulteng/
 Model regresi linear dengan fitur Tahun, Nomor Bulan, dan Kabupaten/Kota (label encoded) menghasilkan R² = 0.1099. Model ini memberikan gambaran awal tren pertumbuhan wisatawan, namun perlu ditingkatkan dengan metode non-linear dan penambahan fitur untuk prediksi yang lebih akurat. Kota Palu mendominasi kunjungan wisatawan, sementara tren pertumbuhan dari 2024 ke 2025 menunjukkan pemulihan sektor pariwisata Sulawesi Tengah.
 
 ---
-
-*Mata Kuliah: Statistika & Probabilitas*
