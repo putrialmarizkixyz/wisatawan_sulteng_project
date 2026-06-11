@@ -20,13 +20,17 @@ Project ini merupakan tugas akhir mata kuliah Statistika & Probabilitas yang ber
 
 ## Dataset
 
+Dataset yang digunakan dalam penelitian ini berasal dari Badan Pusat Statistik (BPS) Provinsi Sulawesi Tengah, yaitu data "Jumlah Perjalanan Wisatawan Nusantara Berdasarkan Kabupaten/Kota Tujuan di Provinsi Sulawesi Tengah". Data diperoleh melalui publikasi statistik resmi BPS dan kemudian dilakukan proses penggabungan, transformasi, serta pembersihan data untuk keperluan analisis dan pemodelan regresi linear.
+
 | Atribut | Nilai |
 |---|---|
-| Sumber | Data resmi gabungan 2024–2026 |
-| Cakupan waktu | Januari 2024 – April 2026 |
-| Jumlah kabupaten/kota | 13 |
-| Total observasi (long format) | 351 |
-| Format asli | Wide (bulan sebagai kolom) |
+| Instansi | Badan Pusat Statistik (BPS) Provinsi Sulawesi Tengah |
+| Nama Dataset | Jumlah Perjalanan Wisatawan Nusantara Berdasarkan Kabupaten/Kota Tujuan di Provinsi Sulawesi Tengah |
+| Sumber Data | https://sulteng.bps.go.id/id/statistics-table/2/MzE2IzI=/jumlah-perjalanan-wisatawan-nusantara-berdasarkan-kabupaten-kota-tujuan-di-provinsi-sulawesi-tengah.html |
+| Cakupan Waktu | Januari 2024 – April 2026 |
+| Jumlah Kabupaten/Kota | 13 |
+| Total Observasi (Long Format) | 351 |
+| Format Asli Data | Wide (bulan sebagai kolom) |
 
 **Variabel utama:**
 - `Kabupaten_Kota` — Nama daerah tujuan wisata
@@ -105,6 +109,13 @@ wisatawan_sulteng_project/
 
 ## Kesimpulan Singkat
 
-Model regresi linear dengan fitur Tahun, Nomor Bulan, dan Kabupaten/Kota (label encoded) menghasilkan R² = 0.1099. Model ini memberikan gambaran awal tren pertumbuhan wisatawan, namun perlu ditingkatkan dengan metode non-linear dan penambahan fitur untuk prediksi yang lebih akurat. Kota Palu mendominasi kunjungan wisatawan, sementara tren pertumbuhan dari 2024 ke 2025 menunjukkan pemulihan sektor pariwisata Sulawesi Tengah.
+Model regresi linear dengan fitur Tahun, Nomor Bulan, dan Kabupaten/Kota (Label Encoding) menghasilkan nilai R² sebesar 0.1099. Hasil ini menunjukkan bahwa model masih memiliki kemampuan prediksi yang terbatas dalam menjelaskan variasi jumlah perjalanan wisatawan nusantara. Meskipun demikian, model dapat digunakan sebagai analisis awal untuk melihat pola dan tren data wisatawan di Provinsi Sulawesi Tengah, namun perlu ditingkatkan dengan metode non-linear dan penambahan fitur untuk prediksi yang lebih akurat. Kota Palu mendominasi kunjungan wisatawan, sementara tren pertumbuhan dari 2024 ke 2025 menunjukkan pemulihan sektor pariwisata Sulawesi Tengah.
+
+---
+
+## Referensi
+
+Badan Pusat Statistik Provinsi Sulawesi Tengah. (2026). Jumlah Perjalanan Wisatawan Nusantara Berdasarkan Kabupaten/Kota Tujuan di Provinsi Sulawesi Tengah. Diakses dari:
+https://sulteng.bps.go.id/id/statistics-table/2/MzE2IzI=/jumlah-perjalanan-wisatawan-nusantara-berdasarkan-kabupaten-kota-tujuan-di-provinsi-sulawesi-tengah.html
 
 ---
